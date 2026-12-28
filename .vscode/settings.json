@@ -1,0 +1,5 @@
+{
+    "idf.currentSetup": "/home/jks/.espressif/v6.1.1/esp-idf",
+    "idf.port": "/dev/ttyUSB0",
+    "idf.flashType": "UART"
+}
